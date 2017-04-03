@@ -27,4 +27,11 @@ pip install -r requirements.txt
 
 Instructions [here](https://github.com/LLCampos/multilingual_report_annotator/wiki/Configuration-file).
 
+### Setup Tables
+
+```
+python manage.py db upgrade
+python manage.py db migrate 
+```
+
 
