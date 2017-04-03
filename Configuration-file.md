@@ -38,8 +38,10 @@ You can get this after creating an account in their [website](http://bioportal.b
 This parameter is used to create a callback URL that Unbabel uses to send back a translation. If the app is on a live server, this is going to just be the root URL of the app. If you're working on a local machine and using Unbabel, you'll need to use something like ngrok. Run:
 
 ```
-ngrok http 80
+ngrok http 5000
 ```
+
+5000 is the port that Flask normally uses. 
 
 Copy the "Forwarding" value and it to the config file. In my case:
 
