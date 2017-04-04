@@ -1,6 +1,6 @@
 # Multilingual Report Annotator
 
-Most of the Ontologies nowadays are in the English language, which is a problem if you want to process some non-English text using Text Mining techniques that use these Ontologies. One solution would be to translate the ontology. Other is to translate the text and this is the approach that is explored in this demo application.
+Most of the ontologies nowadays are in English, which is a problem if you want to process some non-English text using Text Mining techniques that use these ontologies. One solution would be to translate the ontology. Other is to translate the text and this is the approach that is explored in this demo application.
 
 Here we consider the problem of annotating non-English medical reports with [RadLex](http://www.radlex.org/) terms.
 
